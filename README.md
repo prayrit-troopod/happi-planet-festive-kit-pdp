@@ -1,10 +1,10 @@
-# Happi Planet: Festive Cleaning Kit PDP redesign
+# Happi Planet: Trial Cleaning Kit PDP redesign
 
-Design preview of the Festive Cleaning Kit product page. Static snapshot for review, not the live store.
+Design preview of the Trial Cleaning Kit product page (previously Festive Cleaning Kit; URL `/products/festive-cleaning-kit`). Static snapshot for review, not the live store.
 
 Changes from the original page:
 
-- "What's in the box" gift-box card under the price: the six products pop out of the kit box when it scrolls into view.
+- "What's in the box" gift-box card under the price: the six products pop out of the Trial Kit box when it scrolls into view.
 - Add To Cart button under the box, plus the sticky bar's button switched from Sold Out to Add To Cart. Both link to the live store cart with one kit.
 - Eco Friendly / Non Toxic / Plant Based shown as a USP row instead of two dropdowns.
 - Before/After slider rebuilt: labels match the photos, starts off-centre with one hint sweep, drag or tap anywhere.
